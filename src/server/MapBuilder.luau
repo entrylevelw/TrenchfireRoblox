@@ -18,15 +18,16 @@ local WAYPOINTS = {
 	Vector3.new(-25, PATH_Y, 60),
 	Vector3.new(70, PATH_Y, 60),
 }
+-- Each slot sits ~12 studs from two path legs so a knight (range 16) covers both.
 local SLOT_POSITIONS = {
-	Vector2.new(-47, -38),
-	Vector2.new(-47, 5),
-	Vector2.new(0, -35),
-	Vector2.new(0, 0),
-	Vector2.new(48, -20),
-	Vector2.new(48, 35),
-	Vector2.new(0, 38),
-	Vector2.new(-48, 38),
+	Vector2.new(-37, -27),
+	Vector2.new(-59, -27),
+	Vector2.new(13, -48),
+	Vector2.new(-12, -48),
+	Vector2.new(36, 5),
+	Vector2.new(-14, 28),
+	Vector2.new(-12, 48),
+	Vector2.new(-47, -3),
 }
 
 local function block(parent: Instance, name: string, size: Vector3, cframe: CFrame, color: Color3): Part
