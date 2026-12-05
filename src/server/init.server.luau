@@ -1,1 +1,11 @@
-print("Hello world, from server!")
+local GameState = require(script.GameState)
+local MapBuilder = require(script.MapBuilder)
+local EnemyService = require(script.EnemyService)
+local TowerService = require(script.TowerService)
+local WaveService = require(script.WaveService)
+
+local state = GameState.new()
+local map = MapBuilder.build()
+local enemies = EnemyService.new(map.path, state)
+TowerService.new(map.slots, enemies, state)
+WaveService.new(enemies, state):start()
