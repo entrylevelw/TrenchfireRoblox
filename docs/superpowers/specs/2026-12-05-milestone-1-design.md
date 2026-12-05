@@ -7,7 +7,7 @@ A 3D Roblox tower defense in the style of Trenchfire (the user's pixel-art web g
 
 ## Decided with the user
 - Keep Trenchfire's theme and roster (names and stats are a starting point taken from `index.html`: Archers 90g, Knights 100g, Mortar 220g; Goblin and Beetle enemies). Code is rewritten in Luau; nothing is ported line by line.
-- Co-op, 1-4 players on one shared map. Versus mode and the Cloudflare match server are out.
+- Solo focus: one player per server. Co-op (1-4 players on one shared map) was the original scope; the code still supports it but only solo is tuned and tested. Versus mode and the Cloudflare match server are out.
 - 3D, chunky blocky models built from Parts with a pixel-art-style palette, generated in code.
 - Mobile first: tap to select, tap to place, large buttons, no right-click or keyboard.
 - Workflow: Rojo 7.7.1 plus this repo. Terrain, lighting and the map layout live in the Studio place.
